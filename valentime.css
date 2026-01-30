@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle, #ffe6eb, #ffc0cb);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* SLIDER */
+.slider {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: translateX(50px);
+  transition: 1s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateX(0);
+  z-index: 2;
+}
+
+/* TEXT */
+h1 {
+  font-size: 3.2em;
+  color: #b03060;
+}
+
+h2 {
+  font-size: 2.4em;
+  color: #a8325c;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #6d214f;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+/* BUTTON */
+button {
+  padding: 14px 35px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff6b81, #ff4757);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(255, 105, 135, 0.5);
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+/* FADE ANIMATION */
+.fade-up {
+  animation: fadeUp 1.5s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  transition: 0.6s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1) rotate(2deg);
+}
+
+/* MUSIC BOX */
+.music-box {
+  background: rgba(255,255,255,0.3);
+  padding: 40px;
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* HEARTS */
+.hearts span {
+  position: absolute;
+  color: rgba(255,105,135,0.4);
+  font-size: 20px;
+  animation: float 10s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+}

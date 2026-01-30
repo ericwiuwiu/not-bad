@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WulanCantik 💕</title>
+  <link rel="stylesheet" href="valentime.css">
+</head>
+<body>
+
+<!-- BACKGROUND HEARTS -->
+<div class="hearts"></div>
+
+<div class="slider">
+
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+    <div class="content fade-up">
+      <h1>Welcome</h1>
+      <p>Selamat Datang Di laman Pribadi Wulan Setia Ningrum</p>
+      <button onclick="nextSlide()">Masuk 💖</button>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <h2 class="fade-up">Pretty Girl</h2>
+    <div class="gallery fade-up">
+      <img src="gambar/wulan4.jpeg">
+      <img src="gambar/wulan3.jpeg">
+      <img src="gambar/wulan2.jpeg">
+      <img src="gambar/wulan1.jpeg">
+    </div>
+    <button onclick="nextSlide()">Nikmati Musik 🎶</button>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div class="music-box fade-up">
+      <h2>Romantic Music</h2>
+      <p>Biarkan alunan musik menyentuh hati</p>
+      <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+      </audio>
+      <button onclick="prevSlide()">⬅ Kembali</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="valentime.js"></script>
+</body>
+</html>
